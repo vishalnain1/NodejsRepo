@@ -17,9 +17,9 @@
 // console.log(undefined==0);
 
 
-//.       = = =    strict check 
+//.       = = =    strict check  (it also check data types); 
 
-console.log("2"==2);
+console.log("2"==2);    //in this auto conversion happens 
 console.log("2"===2);
 
 
